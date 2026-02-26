@@ -1,0 +1,122 @@
+#NAME:HARSH CHOUDHARY
+#ROLL No.2410030625
+#QUIZ PYTHON 
+
+# Q. 01-01: Sum of 1 to 5
+print("--- Q 01-01 ---")
+print("The sum of 1 to 5 is:", 1 + 2 + 3 + 4 + 5)
+
+# Q. 02-02: Odd or Even 
+print("\n--- Q 02-02 ---")
+n_input = int(input("Enter an integer: "))
+if n_input % 2 == 0:
+    print(f'{n_input} is even')
+else:
+    print(f'{n_input} is odd')
+
+# Q. 03-01: Decorative Output 
+print("\n--- Q 03-01 ---")
+print('*' * 10) 
+print('# ' * 2) 
+
+# Q. 04-01: Variables 
+print("\n--- Q 04-01 ---")
+name = "David Doe"
+address = "1600 Wilshire Blvd #205, Los Angeles CA 90017"
+print(name)
+print(address)
+
+# Q. 05-01: Boolean Logic 
+print("\n--- Q 05-01 ---")
+x, y = 1, 0
+print("x and y:", x and y)
+print("x or y:", x or y)
+print("not x:", not x)
+print("not y:", not y)
+
+# Q. 06-01: Smallest to Largest 
+print("\n--- Q 06-01 ---")
+num1 = int(input("Enter first integer: "))
+num2 = int(input("Enter second integer: "))
+if num1 < num2:
+    print(num1, num2)
+else:
+    print(num2, num1)
+
+# Q. 07-01: Compound Conditionals 
+print("\n--- Q 07-01 ---")
+is_adult = int(input("Are you an adult? (1: yes, 0: no): "))
+is_married = int(input("Are you married? (1: yes, 0: no): "))
+if is_adult == 1 and is_married == 1:
+    print("You are an adult who is married.")
+
+# Q. 08-01: Prime and Composite 
+print("\n--- Q 08-01 ---")
+for n in range(2, 13):
+    is_prime = True
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            is_prime = False
+            break
+    status = "Prime number" if is_prime else "Composite number"
+    print(f"{n}: {status}")
+
+# Q. 09-01: Armstrong Numbers 
+print("\n--- Q 09-01 ---")
+print("Three-digit Armstrong numbers:", end=" ")
+for num in range(100, 1000):
+    digits = [int(d) for d in str(num)]
+    if sum(d**3 for d in digits) == num:
+        print(num, end=" ")
+print()
+
+# Q. 10-01: Nested Loops 
+print("\n--- Q 10-01 ---")
+l1 = ['I like', 'I love']
+l2 = ['pancake.', 'kiwi juice.', 'espresso.']
+for phrase in l1:
+    for item in l2:
+        print(phrase, item)
+
+# Q. 11-01: Dictionary Update 
+print("\n--- Q 11-01 ---")
+person = {'Name': 'David Doe', 'Age': 26, 'Weight' : 82, 'Job': 'Data scientist'}
+person['Father'] = 'John Doe'
+print(person)
+
+# Q. 12-01: Swapping 
+print("\n--- Q 12-01 ---")
+lst = [5, 6, 3, 9, 2, 12, 3, 8, 7]
+for i in range(len(lst)-1):
+    if lst[i] > lst[i+1]:
+        lst[i], lst[i+1] = lst[i+1], lst[i]
+print("List after moving max to end:", lst)
+
+# Q. 13-01: Array Flattening 
+print("\n--- Q 13-01 ---")
+a_2d = [[1, 2], [3, 4], [5, 6]]
+flat_list = []
+for row in a_2d:
+    for val in row:
+        flat_list.append(val)
+print(flat_list)
+
+# Q. 14-01: Dictionary Average 
+print("\n--- Q 14-01 ---")
+maria = {'korean': 94, 'english': 91, 'mathematics': 89, 'science': 83}
+avg_score = sum(maria.values()) / len(maria)
+print(f"Average score: {avg_score}")
+
+# Q. 15-01: Deepcopy 
+print("\n--- Q 15-01 ---")
+school = {'kim': {'age': 16, 'hei': 170, 'grade': 3}, 
+          'lee': {'age': 15, 'hei': 168, 'grade': 2},
+          'choi': {'age': 14, 'hei': 173, 'grade': 1}}
+school2 = copy.deepcopy(school)
+print("school is school2:", school is school2)
+
+# Q. 16-01: Zip and Unpack 
+print("\n--- Q 16-01 ---")
+scores = (('Hyun', 88, 95, 90), ('Kang', 85, 90, 95), ('Park', 70, 90, 80), ('Hong', 90, 90, 95))
+_, _, math_scores, _ = zip(*scores)
+print(f"Average math score: {sum(math_scores)/len(math_scores)}")
